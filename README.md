@@ -12,6 +12,10 @@ Ainda tenho bastante coisa para aprender, mas gosto de colocar a mão na massa, 
 - 🛠️ Estou aprendendo a trabalhar com Git, GitHub e boas práticas de desenvolvimento.
 - 🚀 Meu objetivo é evoluir como desenvolvedor e, aos poucos, construir projetos cada vez mais completos.
 
+### 🌎 Idiomas
+- Português: Nativo
+- Inglês: Intermediário (em desenvolvimento)
+
 ### 🔧 Tecnologias e ferramentas
 
 Tenho estudado e praticado com:
